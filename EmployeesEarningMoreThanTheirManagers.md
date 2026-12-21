@@ -1,8 +1,7 @@
 
 # SQL Interview – Question 182
 
-**Difficulty:** Easy  
-**Topic:** SELF JOIN
+
 
 ## Problem
 
